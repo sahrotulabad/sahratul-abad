@@ -1,0 +1,1 @@
+Salin manifest.webmanifest ke folder public/ saat menyiapkan hosting. Vite akan menyajikannya dari folder public.
